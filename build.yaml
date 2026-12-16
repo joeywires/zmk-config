@@ -23,3 +23,8 @@ include:
     shield: splitkb_aurora_sofle_left
   - board: nice_nano_v2
     shield: splitkb_aurora_sofle_right
+  # Diagnostic image: test whether the OLED affects live RGB updates on the left.
+  - board: nice_nano_v2
+    shield: splitkb_aurora_sofle_left
+    cmake-args: -DCONFIG_ZMK_DISPLAY=n
+    artifact-name: aurora_sofle_left_no_oled
